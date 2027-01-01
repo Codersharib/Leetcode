@@ -19,7 +19,4 @@ public class Solution extends VersionControl {
         }
         return ans;
     }
-    // public boolean isBadVersion(int n){
-    //     return false;
-    // }
 }
